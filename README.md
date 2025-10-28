@@ -3,13 +3,13 @@
 ## install
 
 ```cmd
-pip install withfinal
+pip install withFinal
 ```
 
 ## usage
 
 ```python
-from withfinal import Final
+from Final import Final
 import sys
 
 def doSomething() :

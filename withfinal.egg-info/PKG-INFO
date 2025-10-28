@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: withfinal
-Version: 0.1.1
+Version: 0.1.2
 Summary: Final state
 Author-email: howShouldIChooseMyUsername <trademark2179@gmail.com>
 License: MIT
@@ -14,13 +14,13 @@ Dynamic: license-file
 ## install
 
 ```cmd
-pip install withfinal
+pip install withFinal
 ```
 
 ## usage
 
 ```python
-from withfinal import Final
+from Final import Final
 import sys
 
 def doSomething() :
